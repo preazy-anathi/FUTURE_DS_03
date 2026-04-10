@@ -6,8 +6,6 @@ A comprehensive marketing funnel analysis based on **903,653 real Google Analyti
 
 ---
 
-## 📂 Files Generated
-
 ### 📊 Analysis & Reports (In Workspace)
 Located: `C:\Users\user\Downloads\Task3\FUTURE_DS_03\`
 
